@@ -1,0 +1,6 @@
+*.env
+data/
+fonts/
+__pycache__/
+.vscode/
+.DS_Store

@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    volumes:
+      - .:/code
+    environment:
+      - PROJECT_NAME=${PROJECT_NAME:-sabias_alfa_omega}
+      - DEBUG=${DEBUG:-false}
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - TELEGRAM_CHAT_ID=${TELEGRAM_CHAT_ID}
